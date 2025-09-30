@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Store | Home</title>
+    <link rel="icon" href="./img/online-store.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <link rel="stylesheet" href="./style/gobal.css" />
+  <link rel="stylesheet" href="./style/index.css" />
+  <body>
+    <header>
+      <h1>Shopping Store</h1>
+      <div>
+        <a href="./auth.html" id="login">
+          Login
+          <i class="fa-solid fa-right-to-bracket"></i>
+        </a>
+        <a href="./dashboard.html" id="dashboard">
+          Dashboard
+          <i class="fa-solid fa-house"></i
+        ></a>
+      </div>
+    </header>
+    <div id="search">
+      <input type="text" placeholder="Search Products" />
+      <button><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+    <div id="container">
+      <div id="products"><span id="loader"></span></div>
+      <div id="category">
+        <div>
+          <i class="fa-solid fa-sliders"></i>
+          <p>Categories</p>
+        </div>
+        <ul>
+          <li class="selected">All</li>
+          <li>Electronics</li>
+          <li>Jewelery</li>
+          <li>Men's Clothing</li>
+          <li>Women's Clothing</li>
+        </ul>
+      </div>
+    </div>
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>

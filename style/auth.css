@@ -1,0 +1,78 @@
+div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 150px auto;
+}
+
+h1 {
+  color: var(--color-primary);
+  font-size: 2.4rem;
+}
+
+form {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--color-primary);
+  width: 380px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 8px 16px rgba(241, 49, 91, 0.301); 
+}
+
+form input {
+  width: 90%;
+  padding: 15px;
+  margin: 20px auto 20px;
+  border-radius: 10px;
+  border: 1px solid var(--color-primary);
+  font-size: 1.3rem;
+  color: var(--color-primary);
+}
+
+input:hover {
+  outline: none;
+  border: 2px solid var(--color-primary);
+}
+
+form button {
+  width: 90%;
+  padding: 15px;
+  margin: 20px auto 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1.3rem;
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+button:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  background-color: var(--color-primary);
+  padding: 6px;
+  margin: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  border-radius: 3px;
+  text-align: center;
+  transition: all 0.2s ease-in;
+}
+
+i {
+  margin-right: 6px;
+}
+
+a:hover {
+  transform: scale(1.3);
+}
